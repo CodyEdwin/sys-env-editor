@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.codyedwin.SysEnvEditor</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>SysEnv Editor</name>
+  <summary>Manage system and user environment variables</summary>
+  <developer id="io.github.codyedwin">
+    <name>Cody Edwin</name>
+  </developer>
+
+  <description>
+    <p>
+      SysEnv Editor is a native GTK4 and libadwaita application for inspecting and
+      editing Linux environment variables without hand-editing configuration files.
+    </p>
+    <ul>
+      <li>Overview of variables from the System and User scopes, with user values taking precedence.</li>
+      <li>Read-only snapshot of the current session's environment.</li>
+      <li>Add, rename, edit and delete variables with live validation and search.</li>
+      <li>Review a before/after summary and revert draft changes before anything is written.</li>
+      <li>System variables persisted in /etc/environment through a small Rust helper invoked with pkexec.</li>
+      <li>User variables persisted in ~/.config/environment.d/90-sysenv-editor.conf without elevation.</li>
+      <li>Atomic writes, SHA-256 conflict detection and private rotating backups.</li>
+      <li>Existing comments, blank lines and untouched assignments are preserved verbatim.</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.codyedwin.SysEnvEditor.desktop</launchable>
+  <provides>
+    <binary>sysenv-editor</binary>
+  </provides>
+  <categories>
+    <category>System</category>
+    <category>Settings</category>
+  </categories>
+  <keywords>
+    <keyword>environment</keyword>
+    <keyword>variables</keyword>
+    <keyword>env</keyword>
+    <keyword>shell</keyword>
+    <keyword>configuration</keyword>
+  </keywords>
+
+  <url type="homepage">https://github.com/CodyEdwin/sys-env-editor</url>
+  <url type="bugtracker">https://github.com/CodyEdwin/sys-env-editor/issues</url>
+  <url type="vcs-browser">https://github.com/CodyEdwin/sys-env-editor</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Overview of System and User environment variables</caption>
+      <image>https://raw.githubusercontent.com/CodyEdwin/sys-env-editor/main/docs/screenshots/overview.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Reviewing pending changes before applying them</caption>
+      <image>https://raw.githubusercontent.com/CodyEdwin/sys-env-editor/main/docs/screenshots/review-changes.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.1.0" date="2026-12-31">
+      <description>
+        <p>Initial release.</p>
+        <ul>
+          <li>Native GTK4/libadwaita editor for System, User and current-session variables.</li>
+          <li>Reviewable diffs, literal value encoding and comment-preserving file updates.</li>
+          <li>Polkit-protected system helper with conflict detection, backups and atomic writes.</li>
+          <li>Debian package, relocatable release bundle and SHA-256 checksums.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1"/>
+</component>

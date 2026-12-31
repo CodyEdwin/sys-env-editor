@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=SysEnv Editor
+GenericName=Environment Variable Editor
+Comment=Manage system and user environment variables
+Exec=sysenv-editor
+Icon=io.github.codyedwin.SysEnvEditor
+Terminal=false
+Categories=System;
+Keywords=environment;variable;variables;env;system;configuration;shell;
+StartupNotify=true
+StartupWMClass=sysenv-editor
+SingleMainWindow=true
+X-GNOME-SingleWindow=true

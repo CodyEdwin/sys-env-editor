@@ -1,0 +1,38 @@
+[workspace]
+members = [
+    "crates/sysenv-core",
+    "crates/sysenv-helper",
+    "crates/sysenv-editor",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.92"
+license = "MIT"
+authors = ["Cody Edwin"]
+repository = "https://github.com/CodyEdwin/sys-env-editor"
+
+[workspace.dependencies]
+gtk4 = { version = "0.11", features = ["v4_12"] }
+libadwaita = { version = "0.9", default-features = false, features = ["v1_5"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+thiserror = "2"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+unimplemented = "warn"
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 1
+panic = "abort"

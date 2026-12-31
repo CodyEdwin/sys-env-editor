@@ -1,0 +1,23 @@
+[package]
+name = "sysenv-helper"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Privileged helper for SysEnv Editor system-wide environment changes"
+
+[[bin]]
+name = "sysenv-helper"
+path = "src/main.rs"
+
+[dependencies]
+serde_json.workspace = true
+sysenv-core = { path = "../sysenv-core" }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "sysenv-editor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "A native GTK4 environment-variable editor for Linux"
+
+[[bin]]
+name = "sysenv-editor"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+libadwaita.workspace = true
+sysenv-core = { path = "../sysenv-core" }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

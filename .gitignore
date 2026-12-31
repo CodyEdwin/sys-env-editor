@@ -1,0 +1,7 @@
+/target/
+/dist/
+/build/
+/.opencode/
+*.swp
+*.tmp
+.DS_Store

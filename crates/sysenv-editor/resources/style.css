@@ -1,0 +1,263 @@
+/* SysEnv Editor — custom styles layered on top of libadwaita. */
+
+.sidebar-pane {
+  background-color: @sidebar_bg_color;
+  color: @sidebar_fg_color;
+  border-right: 1px solid alpha(@sidebar_fg_color, 0.10);
+}
+
+.sidebar-header {
+  padding: 18px 16px 10px 16px;
+}
+
+.sidebar-title {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.sidebar-subtitle {
+  font-size: 0.80rem;
+  opacity: 0.62;
+}
+
+.sidebar-section-label {
+  font-size: 0.70rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  opacity: 0.50;
+  margin: 10px 22px 6px 22px;
+}
+
+.navigation-sidebar {
+  background: transparent;
+}
+
+.nav-row {
+  padding: 6px 4px;
+}
+
+.nav-row-icon {
+  opacity: 0.82;
+}
+
+.nav-count {
+  font-size: 0.80rem;
+  font-weight: 600;
+  opacity: 0.50;
+}
+
+.nav-hint {
+  font-size: 0.76rem;
+  opacity: 0.50;
+  margin: 8px 18px 0 18px;
+}
+
+.sidebar-footer {
+  border-top: 1px solid alpha(@sidebar_fg_color, 0.10);
+  padding: 12px 16px;
+}
+
+.sidebar-status {
+  font-size: 0.82rem;
+  font-weight: 600;
+  opacity: 0.72;
+}
+
+.sidebar-footer-note {
+  font-size: 0.74rem;
+  opacity: 0.48;
+}
+
+.page-header {
+  padding: 24px 28px 16px 28px;
+}
+
+.page-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.page-subtitle {
+  font-size: 0.88rem;
+  opacity: 0.62;
+}
+
+.meta-label {
+  font-size: 0.80rem;
+  font-weight: 600;
+  opacity: 0.52;
+}
+
+.list-area {
+  padding: 14px 28px 28px 28px;
+}
+
+.variable-card {
+  background-color: @card_bg_color;
+  color: @card_fg_color;
+  border-radius: 12px;
+  border: 1px solid alpha(@card_fg_color, 0.10);
+  box-shadow: 0 1px 2px alpha(black, 0.04);
+}
+
+.variable-row {
+  padding: 13px 16px 13px 16px;
+}
+
+.variable-row.separated {
+  border-top: 1px solid alpha(@card_fg_color, 0.08);
+}
+
+.variable-key {
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+.variable-value {
+  font-size: 0.90rem;
+  opacity: 0.78;
+}
+
+.variable-value.empty-value {
+  font-style: italic;
+  opacity: 0.45;
+}
+
+.row-detail {
+  font-size: 0.78rem;
+  opacity: 0.50;
+}
+
+.row-actions {
+  border-spacing: 2px;
+}
+
+.badge {
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 1px 7px 1px 7px;
+  border-radius: 999px;
+  background-color: alpha(@card_fg_color, 0.08);
+}
+
+.badge.badge-origin {
+  opacity: 0.68;
+}
+
+.badge.badge-accent {
+  background-color: alpha(@accent_bg_color, 0.18);
+}
+
+.badge.badge-error {
+  background-color: alpha(@error_color, 0.16);
+}
+
+.pending-bar {
+  border-top: 1px solid alpha(@window_fg_color, 0.10);
+  padding: 10px 16px 10px 20px;
+}
+
+.pending-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.empty-state {
+  padding: 48px 24px;
+}
+
+.empty-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.empty-subtitle {
+  font-size: 0.90rem;
+  opacity: 0.60;
+}
+
+.dialog-form {
+  padding: 24px 24px 12px 24px;
+}
+
+.scope-summary {
+  background-color: alpha(@window_fg_color, 0.05);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.scope-summary-text {
+  font-size: 0.84rem;
+  opacity: 0.72;
+}
+
+.field-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  opacity: 0.78;
+}
+
+.hint-label {
+  font-size: 0.80rem;
+  opacity: 0.56;
+}
+
+.error-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.dialog-footer {
+  padding: 10px 16px;
+}
+
+.diff-content {
+  padding: 20px 20px 24px 20px;
+}
+
+.diff-scope-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.diff-scope-path {
+  font-size: 0.78rem;
+  opacity: 0.50;
+}
+
+.diff-card {
+  background-color: @card_bg_color;
+  color: @card_fg_color;
+  border-radius: 10px;
+  border: 1px solid alpha(@card_fg_color, 0.10);
+  padding: 12px 14px;
+}
+
+.diff-key {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.diff-line {
+  font-size: 0.86rem;
+}
+
+.diff-before {
+  opacity: 0.62;
+}
+
+.diff-after {
+  font-weight: 600;
+}
+
+.diff-note {
+  font-size: 0.84rem;
+  opacity: 0.64;
+}
+
+.diff-intro {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
